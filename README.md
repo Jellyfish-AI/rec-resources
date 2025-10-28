@@ -1,10 +1,5 @@
-# Interview Resources
-This repository contains public resources for conducting technical interviews.
+# Jira List Mock App
 
-## Code Review Interview
+This application has a single page, that shows a list of Jira Issues, with the title, and the team assigned to the Jira Issue. It is powered by a single endpoint, and several frontend components.
 
-Inside the `/code_review_interview` folder, you will find a mock Django/React project used to conduct our code review-based interview.
-
-There is a corresponding mock PR that makes changes to these files.
-
-The documenation on this interview can be found in [Interview Process: Fullstack Code Review](https://jelly-ai.atlassian.net/wiki/x/KoDi-g).
+<img width="352" height="275" alt="mock up of a list of jira cards, with the text 'Title of Issue' and 'Team: Name of Team'" src="https://github.com/user-attachments/assets/9371fe5b-0f30-4a88-a035-bb2ec4456a69" />
